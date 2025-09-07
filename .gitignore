@@ -1,0 +1,116 @@
+# 医学影像大文件格式
+*.nrrd
+*.nii
+*.nii.gz
+*.h5
+*.hdf5
+*.dcm
+*.dicom
+*.mha
+*.mhd
+*.img
+*.hdr
+
+# Python缓存文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+PYTHON_ARGCOMPLETE_OK
+
+# 虚拟环境
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# 日志文件
+*.log
+*.out
+*.err
+
+# 临时文件
+*.tmp
+*.temp
+temp/
+tmp/
+
+# 数据目录（包含大文件）
+raw_data/
+seg_data/
+final_data/
+data/
+dataset/
+datasets/
+
+# 输出目录
+output/
+results/
+processed/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 压缩文件
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.tar.bz2
+
+# 大型数据文件
+*.csv
+*.xlsx
+*.xls
+
+# 模型文件
+*.pth
+*.pt
+*.pkl
+*.pickle
+*.model
+*.weights
+
+# 配置文件中的敏感信息
+config.ini
+settings.json
+.env
+
+# 映射文件（可能包含敏感路径信息）
+mapping.txt
+conversion.log
+
+# 统计文件
+*_stats.txt
+analysis.csv
+slice_size_analysis.csv
